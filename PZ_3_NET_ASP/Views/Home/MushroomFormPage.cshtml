@@ -1,0 +1,256 @@
+﻿@{
+    ViewData["Title"] = "Сторінка форми гриба";
+}
+
+@model PZ_3_NET_ASP.Models.MushroomFormPage
+
+<div class="text-center">
+    <h1 class="display-4">Форма для перевірки грибів</h1>
+    <h3>Для заповнення цієї форми бажанно, заради вашого блага, дати повну інформацію, а не тільки мінімальні дані</h3>
+    <h4 class="text-decoration-underline ">Загальна інформація про гриб</h4>
+
+    <form class="text-start fs-5 border border-left" style="padding: 2% 5% ;" asp-action="MLResult" asp-controller="Home">
+        <label>Вкажіть якої форми шапка гриба</label>
+        <select asp-for="CapShape" class="form-select" aria-label="Вкажіть якої форми шапка гриба">
+            <option selected value="b">Колокол</option>
+            <option value="c">Конічний</option>
+            <option value="x">Плоский</option>
+            <option value="f">Шиповидний</option>
+            <option value="k">Втоплений</option>
+            <option value="s">Three</option>
+        </select>
+        <br />
+        <label>Вкажіть якого кольору шапка гриба</label>
+        <select asp-for="CapColor" class="form-select" >
+            <option selected value="y">Жовтий</option>
+            <option value="n">Коричневий</option>
+            <option value="b">Жовто-коричневий</option>
+            <option value="c">Колір кориці</option>
+            <option value="g">Сірий</option>
+            <option value="r">Зелений</option>
+            <option value="u">Фіолетовий</option>
+            <option value="p">Рожевий</option>
+            <option value="w">Білий</option>
+            <option value="e">Червоний</option>
+        </select>
+        <br />
+
+        <label>Чи є синці на грибі?</label>
+        <select asp-for="Bruises" class="form-select">
+            <option selected value="f">Ні</option>
+            <option value="t">Так</option>
+        </select>
+        <br />
+
+        <label>Вкажіть запах гриба</label>
+        <select asp-for="Odor" class="form-select">
+            <option selected value="n">Ніякого запаху</option>
+            <option value="y">Рибний</option>
+            <option value="a">Мигдаля</option>
+            <option value="c">Креозоту</option>
+            <option value="f">Просто смердить</option>
+            <option value="p">Гострий</option>
+            <option value="l">Анісу</option>
+            <option value="s">Пряний</option>
+            <option value="m">Затхлий</option>
+        </select>
+        <br />
+
+        <label>Кількість колець гриба</label>
+        <select asp-for="RingNumber" class="form-select">
+            <option selected value="n">0</option>
+            <option value="o">1</option>
+            <option value="t">2</option>
+        </select>
+        <br />
+
+        <label>Поверхня шапки гриба</label>
+        <select asp-for="CapSurface" class="form-select">
+            <option selected value="f">Волокниста</option>
+            <option value="g">Борозенки</option>
+            <option value="y">Луската</option>
+            <option value="s">Гладка</option>
+        </select>
+        <br />
+
+        <label>Прикріплення зябер</label>
+        <select asp-for="GillAttachment" class="form-select">
+            <option selected value="a">Звичайне прикріплення</option>
+            <option value="d">Низькохідне</option>
+            <option value="f">Вільне</option>
+            <option value="n">Виїмчасте</option>
+        </select>
+        <br />
+
+        <label>Відстань між зябрами гриба</label>
+        <select asp-for="GillSpacing" class="form-select">
+            <option selected value="c">Близьке</option>
+            <option value="w">Скупчене</option>
+            <option value="d">Віддалене</option>
+        </select>
+        <br />
+
+        <label>Розмір зябр гриба</label>
+        <select asp-for="GillSize" class="form-select">
+            <option selected value="n">Вузьке</option>
+            <option value="b">Широке</option>
+        </select>
+        <br />
+
+        <label>Колір зябр гриба</label>
+        <select asp-for="GillColor" class="form-select">
+            <option selected value="y">Жовтий</option>
+            <option value="n">Коричневий</option>
+            <option value="b">Жовто-коричневий</option>
+            <option value="h">Шоколадне</option>
+            <option value="g">Сірий</option>
+            <option value="r">Зелений</option>
+            <option value="u">Фіолетовий</option>
+            <option value="p">Рожевий</option>
+            <option value="w">Білий</option>
+            <option value="k">Чорний</option>
+            <option value="o">Помаранчевий</option>
+            <option value="e">Червоний</option>
+        </select>
+        <br />
+
+        <label>Форма стебля гриба</label>
+        <select asp-for="StalkShape" class="form-select">
+            <option selected value="t">Звужується</option>
+            <option value="e">Збільшується</option>
+        </select>
+        <br />
+
+        <label>Корінь стебля гриба</label>
+        <select asp-for="StalkRoot" class="form-select">
+            <option value="b">Цибулинний</option>
+            <option value="u">Чашеподібний</option>
+            <option value="r">Вкорінений</option>
+            <option value="z">Кореневищний</option>
+            <option value="e">Рівний</option>
+            <option value="c">Булавоподібний</option>
+            <option value="?">Відсутній</option>
+        </select>
+        <br />
+
+        <label>Поверхня стебля гриба над кільцем</label>
+        <select asp-for="StalkSurfaceAboveRing" class="form-select">
+            <option value="f">Волокниста</option>
+            <option value="y">Луската</option>
+            <option value="k">Шовковиста</option>
+            <option value="s">Гладка</option>
+        </select>
+        <br />
+
+        <label>Поверхня стебля гриба під кільцем</label>
+        <select asp-for="StalkSurfaceBelowRing" class="form-select">
+            <option value="f">Волокниста</option>
+            <option value="y">Луската</option>
+            <option value="k">Шовковиста</option>
+            <option value="s">Гладка</option>
+        </select>
+        <br />
+        
+        <label>Колір стебля гриба над кільцем</label>
+        <select asp-for="StalkColorAboveRing" class="form-select">
+            <option value="y">Жовтий</option>
+            <option value="n">Коричневий</option>
+            <option value="b">Жовто-коричневий</option>
+            <option value="c">Колір кориці</option>
+            <option value="g">Сірий</option>
+            <option value="p">Рожевий</option>
+            <option value="w">Білий</option>
+            <option value="o">Помаранчевий</option>
+            <option value="e">Червоний</option>
+        </select>
+        <br />
+
+        <label>Колір стебля гриба під кільцем</label>
+        <select asp-for="StalkColorBelowRing" class="form-select">
+            <option value="y">Жовтий</option>
+            <option value="n">Коричневий</option>
+            <option value="b">Жовто-коричневий</option>
+            <option value="c">Колір кориці</option>
+            <option value="g">Сірий</option>
+            <option value="p">Рожевий</option>
+            <option value="w">Білий</option>
+            <option value="o">Помаранчевий</option>
+            <option value="e">Червоний</option>
+        </select>
+        <br />
+
+        <label>Тип вуалі гриба</label>
+        <select asp-for="VeilType" class="form-select">
+            <option value="f">Універсальний</option>
+            <option value="y">Частковий</option>
+        </select>
+        <br />
+
+        <label>Колір вуалі гриба</label>
+        <select asp-for="VeilColor" class="form-select">
+            <option value="y">Жовтий</option>
+            <option value="n">Коричневий</option>
+            <option value="w">Білий</option>
+            <option value="o">Помаранчевий</option>
+        </select>
+        <br />
+
+        <label>Тип кільця гриба</label>
+        <select asp-for="RingType" class="form-select">
+            <option value="c">Павутинчастий</option>
+            <option value="e">Швидкоплинний</option>
+            <option value="f">Розкльошений</option>
+            <option value="l">Великий</option>
+            <option value="n">Відсутній</option>
+            <option value="p">Кулон</option>
+            <option value="s">Оболонка</option>
+            <option value="z">Зона</option>
+        </select>
+        <br />
+
+        <label>Колір відбитка спор гриба</label>
+        <select asp-for="SporePrintColor" class="form-select">
+            <option value="y">Жовтий</option>
+            <option value="n">Коричневий</option>
+            <option value="b">Блекло-жовтий</option>
+            <option value="h">Шоколадний</option>
+            <option value="g">Сірий</option>
+            <option value="r">Зелений</option>
+            <option value="u">Фіолетовий</option>
+            <option value="p">Рожевий</option>
+            <option value="w">Білий</option>
+            <option value="k">Чорний</option>
+            <option value="o">Помаранчевий</option>
+        </select>
+        <br />
+
+        <label>Популяція грибів з місту його збору</label>
+        <select asp-for="Population" class="form-select">
+            <option value="a">Рясна</option>
+            <option value="c">Скупчена</option>
+            <option value="n">Численна</option>
+            <option value="s">Розсіяна</option>
+            <option value="v">Кілька</option>
+            <option value="y">Поодинока</option>
+        </select>
+        <br />
+
+
+        <label>Середовище існування гриба</label>
+        <select asp-for="Habitat" class="form-select">
+            <option value="g">Трава</option>
+            <option value="l">Лится</option>
+            <option value="m">Луг</option>
+            <option value="p">Біля стежки</option>
+            <option value="u">У місті</option>
+            <option value="w">Біля відходів</option>
+            <option value="d">Просто у лісі</option>
+        </select>
+        <br />
+
+        <div class="d-flex justify-content-center">
+            <button class="btn btn-primary fs-4" type="submit">Відправити запит з аналізу</button>
+        </div>
+    </form>
+    <br/>
+</div>

@@ -1,0 +1,10 @@
+﻿@{
+    ViewData["Title"] = "Результат аналізу";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Результати аналізу гриба</h1>
+    <h2 class="font-weight-bold text-decoration-underline">Ваш гриб є @ViewData["Message"]!</h2>
+    <br/>
+    <a asp-controller="Home" asp-action="MushroomFormPage" class="fs-3 btn btn-success">Перевірити інший гриб</a>
+</div>
